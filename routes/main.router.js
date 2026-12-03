@@ -6,7 +6,7 @@ import issueRouter from "./issue.router.js";
 const mainRouter = express.Router();
 
 mainRouter.get("/welcome", (req, res) => {
-  res.json({ msg: "CI/CD Setup Done" });
+  res.json({ msg: "CI/CD Setup Done!" });
 });
 
 mainRouter.use(userRouter);
