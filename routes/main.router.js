@@ -9,6 +9,10 @@ mainRouter.use(userRouter);
 mainRouter.use(repoRouter);
 mainRouter.use(issueRouter);
 
+mainRouter.get("/welcome", (req, res) => {
+  res.json({ msg: "CI/CD Setup" });
+});
+
 mainRouter.get("/", (req, res) => {
   res.send("Welcome!");
 });
