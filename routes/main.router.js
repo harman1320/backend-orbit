@@ -5,13 +5,13 @@ import issueRouter from "./issue.router.js";
 
 const mainRouter = express.Router();
 
-mainRouter.use(userRouter);
-mainRouter.use(repoRouter);
-mainRouter.use(issueRouter);
-
 mainRouter.get("/welcome", (req, res) => {
   res.json({ msg: "CI/CD Setup Done" });
 });
+
+mainRouter.use(userRouter);
+mainRouter.use(repoRouter);
+mainRouter.use(issueRouter);
 
 mainRouter.get("/", (req, res) => {
   res.send("Welcome!");
